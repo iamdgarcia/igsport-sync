@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# iGPSPORT downloads and local credentials (never commit these)
+# The test .fit fixtures are binary and not committed either; they are
+# regenerated on demand by tests/conftest.py from tests/make_fixtures.py.
+*.fit
+.env
+
+# Editors
+.DS_Store
