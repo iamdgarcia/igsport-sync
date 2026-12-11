@@ -3,12 +3,17 @@
 Download your cycling activities from iGPSPORT and summarise their FIT
 files — from the command line, with no cloud service in between.
 
-iGPSPORT bike computers (iGS series) record rides in the iGPSPORT app, but
-there is no official public API and no bulk export in the app. This tool
-talks to the same endpoints the community tools use, downloads the original
-`.FIT` files for a date range, and prints a summary table (duration,
-distance, heart rate, power, cadence, calories, and TSS when you give it
-your FTP).
+iGPSPORT bike computers (iGS series — iGS620, iGS630, iGS800 and the rest
+of the range) record rides in the iGPSPORT app, but there is no official
+public API and no bulk export in the app. This tool talks to the same
+endpoints the community tools use, downloads the original `.FIT` files for
+a date range, and prints a summary table (duration, distance, heart rate,
+power, cadence, calories, and TSS when you give it your FTP).
+
+If you want your iGPSPORT rides out of the app — into Garmin Connect,
+intervals.icu, a spreadsheet, or just a local backup — this is the way to
+get the original FIT files in bulk, with the full power and heart-rate
+streams.
 
 ## Why this exists
 
@@ -156,7 +161,9 @@ match on date + duration + distance and keep only one copy.
 
 ## How it was verified
 
-- `summary` was run against 28 real downloaded rides: 28 parsed, 0 errors.
+- `summary` was run against 29 real downloaded rides: 29 parsed, 0 errors
+  (28 from September–December 2026, plus one from 10 December 2026 fetched
+  to load a real ride into a training log: 51.1 km, TSS 126).
 - The TSS formula was cross-checked against the TSS Garmin itself computes
   for power-based rides: mean absolute error around 5 TSS points.
 - The international list, detail and download paths answer with an

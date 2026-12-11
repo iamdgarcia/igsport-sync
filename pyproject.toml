@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "igpsport-sync"
 version = "0.1.0"
-description = "Download cycling activities from iGPSPORT and summarise their FIT files"
+description = "Download iGPSPORT cycling activities and summarise their FIT files — power, heart rate, cadence and TSS from the command line"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "igpsport-sync contributors" }]
-keywords = ["igpsport", "cycling", "fit", "tss"]
+keywords = ["igpsport", "cycling", "fit", "fit-file", "bike-computer", "garmin", "tss", "training", "cli"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: End Users/Desktop",
